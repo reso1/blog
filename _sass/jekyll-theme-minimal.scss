@@ -109,11 +109,36 @@ img {
   max-width:100%;
 }
 
-header {
+header, aside {
   width:220px;
   float:left;
-  position:sticky;
   -webkit-font-smoothing:subpixel-antialiased;
+}
+
+.portrait {
+  display:block;
+  width:220px;
+  border-radius:50%;
+  margin:0 auto 20px;
+}
+
+.profile-links {
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  font-size:13px;
+}
+
+aside {
+  clear:left;
+}
+
+aside ul {
+  padding-left:16px;
+}
+
+aside li + li {
+  margin-top:8px;
 }
 
 ul.downloads {
@@ -198,59 +223,43 @@ hr.small {
 }
 
 footer {
-  width:270px;
-  float:left;
-  position:fixed;
-  bottom:50px;
-  -webkit-font-smoothing:subpixel-antialiased;
+  clear:both;
+  text-align:center;
+  font-size:13px;
 }
 
-@media print, screen and (max-width: 960px) {
+footer small {
+  display:block;
+}
+
+@media print, screen and (max-width: 976px) {
 
   div.wrapper {
     width:auto;
     margin:0;
   }
 
-  header, section, footer {
+  header, aside, section, footer {
     float:none;
     position:static;
     width:auto;
   }
 
-  header {
-    padding-right:320px;
+  .portrait {
+    width:150px;
   }
 
   section {
     border:1px solid #e5e5e5;
-    border-width:1px 0;
+    border-width:1px 0 0;
     padding:20px 0;
     margin:0 0 20px;
-  }
-
-  header a small {
-    display:inline;
-  }
-
-  header ul {
-    position:absolute;
-    right:50px;
-    top:52px;
   }
 }
 
 @media print, screen and (max-width: 720px) {
   body {
     word-wrap:break-word;
-  }
-
-  header {
-    padding:0;
-  }
-
-  header ul, header p.view {
-    position:static;
   }
 
   pre, code {

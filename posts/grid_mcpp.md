@@ -35,6 +35,8 @@ As our final coverage is on the small circles instead of the larger sqaures, so 
 2. The iterative and adpative sampling and search schemes on the solution neighborhood, consisting of the roulette wheel selection and simulated annealing.
 3. The ESTC subroutine: its time effiency enables fast computation and evaluatation of a MCPP solution for a set of subgraphs of the small vertices, each assigned to one robot.
 
-Empirically, the above proposed LS-MCPP framework performs and scales well to very-large scale instances  (32 robots and 128x128 grid maps with 11k vertices and 21k edges). Check our [AAAI'24 paper](https://arxiv.org/pdf/2312.10797.pdf) for more details.
+In our [AAAI 2024 paper](https://ojs.aaai.org/index.php/AAAI/article/view/29707), we tested LS-MCPP with 32 robots on 128 × 128 grids with about 11,000 vertices and 21,000 edges.
+
+Our [2025 IEEE Transactions on Robotics paper](https://ieeexplore.ieee.org/document/10989517/) extends this work to avoid conflicts between robots along their coverage paths. We planned for up to 100 robots in simulation and tested continuous-time path deconfliction on two physical robots.
 
 <div style="padding:60% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/894744842?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="LS-MCPP simulation"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>

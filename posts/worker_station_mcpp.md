@@ -20,7 +20,7 @@ layout: post
 ![demo](./../assets/img/worker_station_mrs/sim_traj.png)
 *Figure: Motion trajectories of worker-station MRS using our method.*
 
-#### We validate our method in both simulation and real world robot platform. The [work](https://arxiv.org/abs/2208.02993) is accepted for publication (to appear) by IEEE Robotics and Automation Letters.
+#### We evaluated our method in simulation and on physical robots. We published the [paper](https://ieeexplore.ieee.org/document/9918029) in IEEE Robotics and Automation Letters in 2022.
 
 ![demo](./../assets/img/worker_station_mrs/real_robot.png)
 *Figure: Real robot setup of the worker-station multi-robot system.*

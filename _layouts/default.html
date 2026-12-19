@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.title }}</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     <!--[if lt IE 9]>
@@ -14,56 +15,75 @@
     <div class="wrapper">
       <header>
         {% if site.logo %}
-          <img src="{{site.logo | relative_url}}" style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" class="hoverZoomLink"/>
-          <br><br>
+          <img src="{{ site.logo | relative_url }}" alt="Jingtao Tang" class="portrait">
         {% endif %}
         <h2 style="text-align:center"><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h2>
-        
-        <!-- <p>{{ site.description | default: site.github.project_tagline }}</p> -->
         <p style="text-align:center">
-          <a href="mailto:todd.j.tang@gmail.com">todd.j.tang@gmail.com</a><br>
-          <a href="https://github.com/reso1">reso1</a> &nbsp;/&nbsp;
-          <a href="https://scholar.google.com/citations?user=58xSbH8AAAAJ&hl=en">Google Scholar</a><br>
-          <a href="https://reso1.github.io/blog">reso1.github.io/blog</a>
+          <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+          <span class="profile-links">
+            <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+            <a href="https://scholar.google.com/citations?user=58xSbH8AAAAJ">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/jingtaotang/">LinkedIn</a>
+          </span>
         </p>
-        <hr>
+      </header>
+      <section>
+        {{ content }}
+      </section>
 
+      <aside>
+        <hr>
         <h2>Education</h2>
-        <ul style="list-style-type: disc; padding-left: 15px;">
+        <ul>
           <li>
-            <medium><strong>Ph.D. Candidate</strong>, Computing Science, SFU (Jan. '23 – Present)</medium><br>
-            <small>Dissertation: Mixed Discrete—Continuous Planning on Graphs of Convex Sets (Tentative; May 2027)</small>
+            <strong>Ph.D. candidate</strong> in Computing Science<br>SFU (2023–present, expected 2027)<br>
+            <small><em>Structure-Exploiting Robot Planning</em> (working title)</small>
           </li>
           <li>
-            <medium><strong>M.Eng.</strong>, Software Engineering, ECNU (Sep. '18 – Jun. '21)</medium><br>
-            <small>Dissertation: Multi-Robot Coverage Path and Motion Planning Algorithms for Complex Terrain</small>
+            <strong>M.Eng.</strong> in Software Engineering<br>ECNU (2018–2021)<br>
+            <small><em>Multi-robot Coverage and Motion Planning for Complex Terrain</em></small>
           </li>
-          <li><medium><strong>B.Eng.</strong>, Software Engineering, ECNU (Sep. '14 – Jun. '18)</medium></li>
+          <li><strong>B.Eng.</strong> in Software Engineering<br>ECNU (2014–2018)</li>
         </ul>
         <hr>
-        
+
         <h2>Research Interests</h2>
-        <ul style="list-style-type: disc; padding-left: 15px;">
-          <li>Artificial Intelligence</li>
-          <li>Heuristic Search</li>
-          <li>Multi-Robot Systems</li>
-          <li>Combinatorial Optimization</li>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:artificial_intelligence">Artificial Intelligence</a></li>
+          <li><a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:multi_robot_systems">Multi-Robot Systems</a></li>
+          <li><a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:combinatorial_optimization">Combinatorial Optimization</a></li>
+          <li><a href="https://scholar.google.com/citations?view_op=search_authors&amp;hl=en&amp;mauthors=label:automated_planning">Automated Planning</a></li>
+        </ul>
+        <hr>
+
+        <h2>Selected Honors</h2>
+        <ul>
+          <li>SFU Computing Science Outstanding Student Research Award (2026)</li>
+          <li>Clark Wilson Graduate Scholarship (2026)</li>
+          <li>Best Paper Award, RSS Workshop on Scalable and Resilient Multi-Robot Systems (2025)</li>
+          <li>SFU Faculty of Applied Science Graduate Fellowship (2025, 2026)</li>
+          <li>Pacific Metals / Leon Lotzkar Memorial Graduate Scholarship (2023, 2025)</li>
+          <li>Robar Industries Ltd. Graduate Scholarship (2024)</li>
+          <li>Outstanding Graduate, Shanghai and ECNU (2021)</li>
+          <li>National Scholarship for Graduate Students, China (2020)</li>
         </ul>
         <hr>
 
         <h2>Academic Service</h2>
-        <ul style="list-style-type: disc; padding-left: 15px;">
-          <li><strong>Organizer:</strong> <a href="https://nwrsymposium.github.io/">NWRS (2025)</a></li>
-          <li><strong>Conference reviewer:</strong> ICRA, IROS, AAAI, ECAI, ICAPS</li>
-          <li><strong>Journal reviewer:</strong> T-RO, T-Mech, RA-L, JFR, RAS, EAAI</li>
-          <li><strong>Volunteer:</strong> ROS Summer School China (2018–2020), <a href="https://aaai.org/conference/aaai/aaai-24/">AAAI (2024)</a>, <a href="https://www.ai-crv.ca/">AI/CRV (2026)</a></li>
+        <ul>
+          <li><strong>Organizer</strong><br><a href="https://wo-mapf.github.io/aaai27/">8th Workshop on Multi-Agent Path Finding (AAAI-27)</a> and <a href="https://nwrsymposium.github.io/">Northwest Robotics Symposium (2025)</a></li>
+          <li><strong>Conference reviewer</strong><br>AAAI, ICAPS, ECAI, ICRA, IROS, RSS</li>
+          <li><strong>Journal reviewer</strong><br>T-RO, RA-L, T-Mech, JFR</li>
+          <li><strong>Volunteer</strong><br><a href="https://www.ai-crv.ca/">AI/CRV (2026)</a>, <a href="https://aaai.org/conference/aaai/aaai-24/">AAAI (2024)</a>, ROS Summer School China (2018–2020)</li>
         </ul>
         <hr>
 
-        <h2>Talks</h2>
-        <p><strong>AI/CRV Nectar Track (May. 2026):</strong> Space-Time Graphs of Convex Sets for Multi-Robot Motion Planning &amp; GHOST: Solving the Traveling Salesman Problem on Graphs of Convex Sets</p>
-        <p><strong>SFU-Robotics Seminar (Dec. 2025):</strong> A Tutorial on GCS for Mixed Discrete—Continuous Planning in Robotics</p>
-        <p><strong>NWRS (Jun. 2025):</strong> Large-Scale Multi-Robot Coverage Path Planning on Grids with Path Deconfliction</p>
+        <h2>Selected Talks</h2>
+        <p><strong>Software Engineering Institute, ECNU</strong> (Dec. 2026)<br>Structure-Exploiting Planning for Robotic Systems</p>
+        <p><strong>Invited talk, IDM-Lab, UC Irvine</strong> (Oct. 2026)<br>Spatiotemporal and Multi-Robot Motion Planning on Graphs of Space-Time Convex Sets</p>
+        <p><strong>Robotics Seminar, SFU</strong> (Dec. 2025)<br>A Tutorial on GCS for Mixed Discrete–Continuous Planning in Robotics</p>
+      </aside>
+      <footer>
         <hr>
 
         {% if site.github.is_user_page %}
@@ -77,14 +97,9 @@
           <li><a href="{{ site.github.repository_url }}">View On <strong>GitHub</strong></a></li>
         </ul>
         {% endif %}
-        <p><small>This website is hosted on <a href="{{ site.github.repository_url }}">GitHub Pages</a> (Jekyll Minimal theme by <a href="https://github.com/orderedlist">orderedlist</a></small>)</p>
-        
-      </header>
-      <section>
-
-      {{ content }}
-
-      </section>
+        Last Updated <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: "%B %-d, %Y" }}</time>
+        <small>Hosted on <a href="https://pages.github.com/">GitHub Pages</a> with the Minimal theme by <a href="https://github.com/orderedlist">orderedlist</a></small>
+      </footer>
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     {% if site.google_analytics %}
